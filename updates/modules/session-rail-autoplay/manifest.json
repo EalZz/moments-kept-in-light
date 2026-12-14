@@ -1,0 +1,27 @@
+{
+  "id": "session-rail-autoplay",
+  "version": "1.0.0",
+  "title": "세션 슬라이드 동시 자동 재생",
+  "baseCommit": "c1e54c341b420e2307ae381faa7be895b4c7a265",
+  "requires": [
+    "photo-zone-rails"
+  ],
+  "databaseMigrations": [],
+  "files": [
+    {
+      "path": "public/session-rail.js",
+      "beforeSha256": "ceb6689fc3c27acad73a60aab964ea3761e770e257a657b4a25ef6a262581b7f",
+      "afterSha256": "ecfa5c9b9c06cb2fa90e0511a6d5c97e162d989f046706e0878653c14eb1681a"
+    }
+  ],
+  "tests": [
+    "node --test test/session-rail.node.mjs test/session-card.node.mjs"
+  ],
+  "requiredMarkers": [
+    {
+      "path": "public/session-rail.js",
+      "text": "function mountSessionRails("
+    }
+  ],
+  "patchSha256": "6b27fc6d0b1c8433a442f4eddc630d0a7857509c38f05330350f012f5ee7a7a8"
+}

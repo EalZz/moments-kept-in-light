@@ -1,0 +1,42 @@
+diff --git a/public/session-rail.js b/public/session-rail.js
+index 3f9a53eaf64f6711ace99b5fa52e401f29b95e47..9b46b226c6f29fce722cd15940a5ab95d83b5e9c 100644
+--- a/public/session-rail.js
++++ b/public/session-rail.js
+@@ -12,5 +12,4 @@ function mountSessionRails(elements) {
+   const controller = new AbortController()
+   const { signal } = controller
+-  const mobile = matchMedia('(max-width: 620px)')
+   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)')
+   let frame = 0
+@@ -137,5 +136,5 @@ function mountSessionRails(elements) {
+     const wasOverflowing = state.overflow
+     const position = state.position / state.step
+-    state.overflow = cards.length > (mobile.matches ? 1 : 2)
++    state.overflow = cards.length > 1
+     rail.classList.toggle('is-scrollable', state.overflow)
+     rail.style.setProperty('--rail-content-width', contentWidth + 'px')
+@@ -212,7 +211,5 @@ function mountSessionRails(elements) {
+     const elapsed = Math.min(40, now - (lastFrame || now))
+     lastFrame = now
+-    const snapping = visible.some((state) => state.snap)
+-    let active = null
+-    let distance = Infinity
++    const autoplay = !document.hidden && !reducedMotion.matches && !document.body.classList.contains('intro-on')
+     for (const state of visible) {
+       if (state.snap) {
+@@ -227,12 +224,7 @@ function mountSessionRails(elements) {
+         continue
+       }
+-      const { top, height } = state.rail.getBoundingClientRect()
+-      const fromCenter = Math.abs(top + height / 2 - innerHeight / 2)
+-      if (fromCenter < distance) { active = state; distance = fromCenter }
+-    }
+-    if (active && !snapping && !active.hovered && !active.gesture && !document.hidden && !reducedMotion.matches &&
+-        !document.body.classList.contains('intro-on') && !active.rail.querySelector(':focus-visible')) {
+-      active.position = sessionRailModulo(active.position + elapsed * 0.022, active.step * active.cards.length)
+-      paint(active)
++      if (!autoplay || state.hovered || state.gesture || state.rail.querySelector(':focus-visible')) continue
++      state.position = sessionRailModulo(state.position + elapsed * 0.0154, state.step * state.cards.length)
++      paint(state)
+     }
+     frame = requestAnimationFrame(tick)
