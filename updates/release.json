@@ -1,7 +1,9 @@
 {
-  "tag": "feature-updates-2026-11-25-2",
-  "title": "세션 카드 기본 테두리 숨기기 · 2026-11-25",
+  "tag": "feature-updates-2026-12-14",
+  "title": "세션 슬라이드 동시 재생 · View all · 대형 화면 페이드 | 2026-12-14",
   "modules": [
-    "session-card-border"
+    "session-rail-autoplay",
+    "session-view-all",
+    "session-rail-fade"
   ]
 }

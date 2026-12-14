@@ -31,6 +31,9 @@
 | [개인 세션 카드와 대표 사진 구도](docs/features/personal-session-cards.md) | 가로형 개인 세션 카드와 PC·모바일 구도 미리보기 | 선택 업데이트 | [설명서](updates/modules/personal-session-cards/README.md) · [Codex 요청문](updates/modules/personal-session-cards/CODEX.md) |
 | [세션 카드 기본 테두리 숨기기](docs/features/personal-session-cards.md#기본-테두리-숨기기) | 포인터를 올리거나 키보드로 포커스할 때만 회색 선 표시 | 선택 업데이트 | [설명서](updates/modules/session-card-border/README.md) · [ZIP](https://github.com/EalZz/moments-kept-in-light/releases/download/feature-updates-2026-11-25-2/session-card-border-1.0.0.zip) |
 | [Photo Zone과 가로 세션 카드](docs/features/photo-zone-rails.md) | 행사 예약 촬영의 별도 갤러리와 가로 루프 | 선택 업데이트 | [설명서](updates/modules/photo-zone-rails/README.md) · [Codex 요청문](updates/modules/photo-zone-rails/CODEX.md) |
+| [세션 슬라이드 동시 자동 재생](docs/features/session-rail-autoplay.md) | 두 줄을 같은 속도로 재생하고 조작한 줄만 정지 | 선택 업데이트 | [설명서](updates/modules/session-rail-autoplay/README.md) · [ZIP](https://github.com/EalZz/moments-kept-in-light/releases/download/feature-updates-2026-12-14/session-rail-autoplay-1.0.0.zip) |
+| [세션 전체 보기와 갤러리 전환](docs/features/session-view-all.md) | View all로 대표 사진과 미리보기를 한눈에 탐색 | 선택 업데이트 | [설명서](updates/modules/session-view-all/README.md) · [ZIP](https://github.com/EalZz/moments-kept-in-light/releases/download/feature-updates-2026-12-14/session-view-all-1.0.0.zip) |
+| [큰 화면 세로선에 맞춘 슬라이드 페이드](docs/features/session-rail-fade.md) | 넓은 모니터에서 양쪽 세로선에 맞춰 슬라이드 숨기기 | 선택 업데이트 | [설명서](updates/modules/session-rail-fade/README.md) · [ZIP](https://github.com/EalZz/moments-kept-in-light/releases/download/feature-updates-2026-12-14/session-rail-fade-1.0.0.zip) |
 | [홈 섹션 순서 드래그](docs/features/home-section-order.md) | 세 섹션을 직접 끌어 홈 순서 지정 | 선택 업데이트 | [설명서](updates/modules/home-section-order/README.md) · [Codex 요청문](updates/modules/home-section-order/CODEX.md) |
 | [갤러리 배치 개선](docs/features/gallery-layout.md) | 모바일 홀수·혼합 사진 배치, 데스크톱 중앙 정렬 | 선택 업데이트 | [설명서](updates/modules/gallery-layout/README.md) · [Codex 요청문](updates/modules/gallery-layout/CODEX.md) |
 | [메인 사진 전환 안정화](docs/features/featured-photo-transition.md) | 사진 준비 후 설명과 함께 전환, 실패·연속 조작 처리 | 선택 업데이트 | [설명서](updates/modules/featured-photo-transition/README.md) · [Codex 요청문](updates/modules/featured-photo-transition/CODEX.md) |
@@ -50,3 +53,5 @@
 - **메인 사진을 넘길 때 사진과 설명이 어긋난다** → [메인 사진 전환 안정화](docs/features/featured-photo-transition.md)
 
 세션 기능은 **사람별 모델 표시 이름 → 개인 세션 카드 → Photo Zone → 홈 섹션 순서 드래그** 순으로 필요한 단계까지 적용합니다. [기능별 ZIP](https://github.com/EalZz/moments-kept-in-light/releases/tag/feature-updates-2026-11-25) · [적용·복구 안내](updates/APPLY.md)
+
+**[세션 슬라이드 ZIP 3종](https://github.com/EalZz/moments-kept-in-light/releases/tag/feature-updates-2026-12-14)**은 Photo Zone 설치 후 각각 선택할 수 있습니다.
