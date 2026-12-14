@@ -1,0 +1,27 @@
+{
+  "id": "session-rail-fade",
+  "version": "1.0.0",
+  "title": "큰 화면 세로선에 맞춘 슬라이드 페이드",
+  "baseCommit": "c1e54c341b420e2307ae381faa7be895b4c7a265",
+  "requires": [
+    "photo-zone-rails"
+  ],
+  "databaseMigrations": [],
+  "files": [
+    {
+      "path": "public/style.css",
+      "beforeSha256": "e68e2084176880c362a1253248353832cc63f2ea1591f67d07de94538f4fcddd",
+      "afterSha256": "de45b523a1450cd01017dababe96812109c7d94767d72bfba1401f71f64f0657"
+    }
+  ],
+  "tests": [
+    "node --test test/session-rail.node.mjs test/session-card.node.mjs"
+  ],
+  "requiredMarkers": [
+    {
+      "path": "public/session-rail.js",
+      "text": "function mountSessionRails("
+    }
+  ],
+  "patchSha256": "009c27e7aa0adc7a430db16f68aa60e5d1ae1640f0878f6948a0852a62f6cddc"
+}

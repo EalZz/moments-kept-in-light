@@ -1,0 +1,20 @@
+diff --git a/public/style.css b/public/style.css
+index 48cae00e875d1e9bf36380092de7648fffe87a42..01bc9182471e749ac20f9d549fe2c2c0d7b56c93 100644
+--- a/public/style.css
++++ b/public/style.css
+@@ -1318,4 +1318,15 @@ main.wrap { padding-top: 76px; }
+   );
+ }
++@media (min-width: 1320px) {
++  .session-rail.is-scrollable {
++    /* 세로 가이드 안쪽 80px에서만 페이드하고 바깥의 투명한 카드는 클릭되지 않게 합니다. */
++    --guide-inset: calc((100vw - 1200px) / 2);
++    clip-path: inset(0 var(--guide-inset));
++    mask-image: linear-gradient(to right,
++      transparent var(--guide-inset), #000 calc(var(--guide-inset) + 80px),
++      #000 calc(100% - var(--guide-inset) - 80px), transparent calc(100% - var(--guide-inset))
++    );
++  }
++}
+ .session-rail.is-scrollable .session-rail-track {
+   justify-content: flex-start;
