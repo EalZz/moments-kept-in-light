@@ -1,0 +1,43 @@
+{
+  "id": "session-view-all",
+  "version": "1.0.0",
+  "title": "세션 전체 보기와 갤러리 전환",
+  "baseCommit": "c1e54c341b420e2307ae381faa7be895b4c7a265",
+  "requires": [
+    "photo-zone-rails"
+  ],
+  "databaseMigrations": [],
+  "files": [
+    {
+      "path": "public/app.js",
+      "beforeSha256": "b6ee244aa4d70e8a15dd15731eab6804538a8c7271ab16ec3fafb7e1c40cb85b",
+      "afterSha256": "2dc1a375c6a6e7e3e902f580a28d6bc2efbcc0e4204e5bdd715950a2419bb046"
+    },
+    {
+      "path": "public/session-rail.js",
+      "beforeSha256": "ceb6689fc3c27acad73a60aab964ea3761e770e257a657b4a25ef6a262581b7f",
+      "afterSha256": "8a51c534e792a603da024f40fee92f2d82488c4d9df94b04babc51d3d5ace279"
+    },
+    {
+      "path": "public/style.css",
+      "beforeSha256": "e68e2084176880c362a1253248353832cc63f2ea1591f67d07de94538f4fcddd",
+      "afterSha256": "543259739a317ed1bac7874fe0c49b12470428a79f49429aca4ab1e46b6b1701"
+    },
+    {
+      "path": "test/session-view-all.node.mjs",
+      "beforeSha256": null,
+      "afterSha256": "f5d50e54a54338ab0425a94684476c7b91812c1b0f35101479a71cf218d11c0c"
+    }
+  ],
+  "tests": [
+    "node --test test/session-rail.node.mjs test/session-card.node.mjs",
+    "node --test test/session-view-all.node.mjs"
+  ],
+  "requiredMarkers": [
+    {
+      "path": "public/session-rail.js",
+      "text": "function mountSessionRails("
+    }
+  ],
+  "patchSha256": "70df8e8f7d9e801184740febae30de80a11bbfaf6b0e8cc2fe048720c6abea87"
+}
